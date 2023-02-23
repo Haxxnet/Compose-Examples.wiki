@@ -13,6 +13,7 @@ If you want to share your working `docker-compose.yml` file to the project, plea
 3. All volume bind mount paths should default to `/mnt/docker-volumes/<container-name>/` to stay persitent.
 4. All examples should contain a `README.md` with a reference to the official FOSS project (e.g. GitHub page or homepage).
 5. Provide helpful steps, tricks, notes in the required `README.md` of a FOSS project example.
+6. May also adjust the root `README.md` file and append your newly added project + a description.
 
 ## How to submit examples
 
